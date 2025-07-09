@@ -37,3 +37,5 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 Create migrations:
 npx prisma migrate dev --name init_db
+
+Seeding database:
