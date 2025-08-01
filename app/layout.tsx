@@ -32,12 +32,14 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <AuthProvider>
-          {children}
+          <div className="flex flex-col">
+            <div className="flex-1">{children}</div>
 
-          <Toaster />
-
-          <Footer />
+            <Footer />
+          </div>
         </AuthProvider>
+
+        <Toaster />
       </body>
     </html>
   )
