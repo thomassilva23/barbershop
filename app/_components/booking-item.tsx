@@ -5,6 +5,7 @@ import { Card, CardContent } from "./ui/card"
 import { Avatar, AvatarImage } from "./ui/avatar"
 import { Prisma } from "@prisma/client"
 import { format, isFuture } from "date-fns"
+import { ptBR } from "date-fns/locale"
 import {
   Sheet,
   SheetClose,
