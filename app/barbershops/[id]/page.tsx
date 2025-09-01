@@ -36,7 +36,7 @@ const BarbershopPage = async ({ params }: BarbershopPageProps) => {
           src={barbershop?.imageUrl}
           fill
           className="object-cover"
-          alt={barbershop?.name}
+          alt={barbershop.name}
         />
 
         <Button
@@ -65,7 +65,7 @@ const BarbershopPage = async ({ params }: BarbershopPageProps) => {
       </div>
 
       <div className="border-b border-solid p-5">
-        <h1 className="mb-3 text-xl font-bold">{barbershop?.name}</h1>
+        <h1 className="mb-3 text-xl font-bold">{barbershop.name}</h1>
 
         <div className="mb-2 flex items-center gap-2">
           <MapPinIcon className="text-primary" size={18} />
@@ -78,7 +78,7 @@ const BarbershopPage = async ({ params }: BarbershopPageProps) => {
         </div>
       </div>
 
-      <div className="space-y-3 border-b border-solid p-5">
+      <div className="space-y-2 border-b border-solid p-5">
         <h2 className="text-xs font-bold uppercase text-gray-400">Sobre nós</h2>
         <p className="text-justify text-sm">{barbershop?.description}</p>
       </div>
@@ -88,7 +88,11 @@ const BarbershopPage = async ({ params }: BarbershopPageProps) => {
 
         <div className="space-y-3">
           {barbershop.services.map((service) => (
-            <ServiceItem key={service.id} service={service} />
+            <ServiceItem
+              key={service.id}
+              barbershop={JSON.parse(JSON.stringify(barbershop))}
+              service={JSON.parse(JSON.stringify(service))}
+            />
           ))}
         </div>
       </div>
@@ -101,4 +105,5 @@ const BarbershopPage = async ({ params }: BarbershopPageProps) => {
     </div>
   )
 }
+
 export default BarbershopPage

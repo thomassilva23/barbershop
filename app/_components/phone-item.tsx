@@ -8,12 +8,12 @@ interface PhoneItemProps {
   phone: string
 }
 
-const handleCopyPhoneClick = (phone: string) => {
-  navigator.clipboard.writeText(phone)
-  toast.success("Número copiado para a área de transferência")
-}
-
 const PhoneItem = ({ phone }: PhoneItemProps) => {
+  const handleCopyPhoneClick = (phone: string) => {
+    navigator.clipboard.writeText(phone)
+    toast.success("Número copiado para a área de transferência.")
+  }
+
   return (
     <div className="flex justify-between" key={phone}>
       <div className="flex items-center gap-2">

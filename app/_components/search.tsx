@@ -1,8 +1,8 @@
 "use client"
 
 import { SearchIcon } from "lucide-react"
-import { Input } from "./ui/input"
 import { Button } from "./ui/button"
+import { Input } from "./ui/input"
 import { useRouter } from "next/navigation"
 import { zodResolver } from "@hookform/resolvers/zod"
 
@@ -48,7 +48,7 @@ const Search = () => {
               <FormMessage />
             </FormItem>
           )}
-        ></FormField>
+        />
         <Button type="submit">
           <SearchIcon />
         </Button>
