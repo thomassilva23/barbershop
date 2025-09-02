@@ -65,12 +65,12 @@ const Home = async () => {
           ))}
         </div>
 
-        <div className="relative mt-6 h-[150px] w-full">
+        <div className="relative mt-6 h-[150px] w-full lg:h-[300px]">
           <Image
             alt="Agende nos melhores com FSW Barber"
             src="/banner-01.png"
             fill
-            className="rounded-xl object-cover"
+            className="rounded-xl object-cover lg:object-contain"
           />
         </div>
 

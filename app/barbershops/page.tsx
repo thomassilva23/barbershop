@@ -52,7 +52,7 @@ const BarbershopsPage = async ({ searchParams }: BarbershopsPageProps) => {
           &quot;
         </h2>
 
-        <div className="grid grid-cols-2 gap-4">
+        <div className="grid grid-cols-2 gap-4 lg:mb-8 lg:grid-cols-4">
           {barbershops.map((barbershop) => (
             <BarbershopItem key={barbershop.id} barbershop={barbershop} />
           ))}

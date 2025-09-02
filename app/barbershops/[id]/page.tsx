@@ -31,7 +31,7 @@ const BarbershopPage = async ({ params }: BarbershopPageProps) => {
 
   return (
     <div>
-      <div className="relative h-[250px] w-full">
+      <div className="relative h-[250px] w-full lg:h-[500px]">
         <Image
           src={barbershop?.imageUrl}
           fill
@@ -86,7 +86,7 @@ const BarbershopPage = async ({ params }: BarbershopPageProps) => {
       <div className="space-y-3 border-b border-solid p-5">
         <h2 className="text-xs font-bold uppercase text-gray-400">Serviços</h2>
 
-        <div className="space-y-3">
+        <div className="space-y-3 lg:grid lg:grid-cols-4 lg:gap-8 lg:space-y-0">
           {barbershop.services.map((service) => (
             <ServiceItem
               key={service.id}
@@ -97,7 +97,7 @@ const BarbershopPage = async ({ params }: BarbershopPageProps) => {
         </div>
       </div>
 
-      <div className="space-y-3 p-5">
+      <div className="space-y-3 p-5 lg:grid lg:grid-cols-4 lg:gap-8 lg:space-y-0">
         {barbershop.phones.map((phone) => (
           <PhoneItem phone={phone} key={phone} />
         ))}
