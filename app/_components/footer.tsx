@@ -6,7 +6,8 @@ const Footer = () => {
       <Card>
         <CardContent className="px-5 py-6">
           <p className="text-sm text-gray-400">
-            &copy; 2025 Copyright <span className="font-bold">FSW Barber</span>
+            &copy; 2025 Copyright{" "}
+            <span className="font-bold">Sistema de barbearias</span>
           </p>
         </CardContent>
       </Card>

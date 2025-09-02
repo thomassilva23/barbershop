@@ -67,8 +67,8 @@ const Home = async () => {
 
         <div className="relative mt-6 h-[150px] w-full lg:h-[300px]">
           <Image
-            alt="Agende nos melhores com FSW Barber"
-            src="/banner-01.png"
+            alt="Agende nos melhores"
+            src="/banner-01.jpg"
             fill
             className="rounded-xl object-cover lg:object-contain"
           />

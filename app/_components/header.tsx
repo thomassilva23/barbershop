@@ -11,7 +11,12 @@ const Header = () => {
     <Card>
       <CardContent className="flex flex-row items-center justify-between p-5">
         <Link href="/">
-          <Image alt="FSW Barber" src="/logo.png" height={18} width={120} />
+          <Image
+            alt="Logo barbearia"
+            src="/logo-2.png"
+            width={100}
+            height={20}
+          />
         </Link>
 
         <Sheet>
